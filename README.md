@@ -2,6 +2,8 @@
 
 Zero-dependency starter skill and deterministic prose linter to catch AI clichés and unfinished placeholders in academic drafts without touching your statistics.
 
+![Academic Agent CLI Demo](assets/a3_demo.gif)
+
 ## Quickstart
 
 ```bash
@@ -10,8 +12,10 @@ python3 lint_academic_prose_lite.py sample_abstract.md
 
 Drop `SKILL-deai-lite.md` into your Claude Code, Cursor, Codex, or Antigravity skills directory.
 
-## Full 4-Skill + 3-CLI Suite
+## Full 4-Skill + 3-CLI Suite (Launch Offer ~50% Off)
 
 Need the full anti-hallucination `citation-verifier` (Crossref & OpenAlex API checks + retraction audit), `peer-review-rebuttal` comment ledger generator, `reproducible-analysis-guard` leakage checklist, Cursor `.mdc` rules, and the complete 25-pattern rewrite guide?
 
-Get the complete **Alcyone Academic Agent Skill Pack** at: https://alcyonecraft.gumroad.com/l/academic-agent-skill-pack
+- **Alcyone Academic Agent Skill Pack**: https://alcyonecraft.gumroad.com/l/academic-agent-skill-pack
+- **5-in-1 Complete Researcher Suite Bundle**: https://alcyonecraft.gumroad.com/l/complete-researcher-suite
+- Use code **`LAUNCH20`** at checkout for an extra **20% off**.
