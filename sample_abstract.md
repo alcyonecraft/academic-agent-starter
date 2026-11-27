@@ -1,0 +1,1 @@
+In recent years, the ever-evolving landscape of biomedical ML has undergone a paradigm shift. Here, we delve into pivotal pathways (n = 310, AUROC = 0.84) paving the way for clinical deployment. TODO: confirm external cohort ID.
