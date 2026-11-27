@@ -16,6 +16,6 @@ Drop `SKILL-deai-lite.md` into your Claude Code, Cursor, Codex, or Antigravity s
 
 Need the full anti-hallucination `citation-verifier` (Crossref & OpenAlex API checks + retraction audit), `peer-review-rebuttal` comment ledger generator, `reproducible-analysis-guard` leakage checklist, Cursor `.mdc` rules, and the complete 25-pattern rewrite guide?
 
-- **Alcyone Academic Agent Skill Pack**: https://alcyonecraft.gumroad.com/l/academic-agent-skill-pack
-- **5-in-1 Complete Researcher Suite Bundle**: https://alcyonecraft.gumroad.com/l/complete-researcher-suite
+- **Alcyone Academic Agent Skill Pack**: https://alcyonecraft.gumroad.com/l/academic-agent-skill-pack?utm_source=github&utm_medium=readme&utm_campaign=a3_starter
+- **All Alcyone Research Suites**: https://alcyonecraft.gumroad.com/?utm_source=github&utm_medium=readme&utm_campaign=a3_storefront
 - Use code **`LAUNCH20`** at checkout for an extra **20% off**.
