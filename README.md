@@ -1,14 +1,23 @@
 # Alcyone Academic Agent Starter (Free MIT Edition)
 
+[![PyPI version](https://img.shields.io/pypi/v/alcyone-prose-lint?color=2F868D)](https://pypi.org/project/alcyone-prose-lint/)
+
 Zero-dependency starter skill and deterministic prose linter to catch AI clichés and unfinished placeholders in academic drafts without touching your statistics.
 
 ![Academic Agent CLI Demo](assets/a3_demo.gif)
 
 ## Quickstart
 
+Install the standalone CLI from PyPI or run the local script directly:
+
 ```bash
+pip install alcyone-prose-lint
+alcyone-lint sample_abstract.md --strict
+# Or standalone script:
 python3 lint_academic_prose_lite.py sample_abstract.md
 ```
+
+- **5-State Crossref DOI & BibTeX Auditor CLI**: https://github.com/alcyonecraft/alcyone-cite-audit
 
 Drop `SKILL-deai-lite.md` into your Claude Code, Cursor, Codex, or Antigravity skills directory.
 
