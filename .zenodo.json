@@ -1,0 +1,19 @@
+{
+  "title": "Alcyone Academic Agent Starter: Zero-Dependency De-AI Linter and Agent Guardrails",
+  "upload_type": "software",
+  "license": "MIT",
+  "description": "Zero-dependency Python De-AI prose linter and modular AI coding agent skill guardrails for Claude Code, Cursor, Codex, and Antigravity, catching LLM cliches and leftover placeholders while preserving exact statistics. Tools and full suite: https://alcyonecraft.pages.dev/",
+  "keywords": [
+    "academic-writing",
+    "ai-agents",
+    "claude-code",
+    "cursor-rules",
+    "linter"
+  ],
+  "creators": [
+    {
+      "name": "Alcyone",
+      "affiliation": "Alcyone Research Craft"
+    }
+  ]
+}
