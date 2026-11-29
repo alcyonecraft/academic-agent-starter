@@ -1,5 +1,7 @@
 # Alcyone Academic Agent Starter (Free MIT Edition)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24644460.svg)](https://doi.org/10.5281/zenodo.24644460)
+
 [![PyPI version](https://img.shields.io/pypi/v/alcyone-prose-lint?color=2F868D)](https://pypi.org/project/alcyone-prose-lint/)
 
 Zero-dependency starter skill and deterministic prose linter to catch AI clichés and unfinished placeholders in academic drafts without touching your statistics.
