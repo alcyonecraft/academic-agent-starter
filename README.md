@@ -21,7 +21,7 @@ python3 lint_academic_prose_lite.py sample_abstract.md
 
 - **5-State Crossref DOI & BibTeX Auditor CLI**: https://github.com/alcyonecraft/alcyone-cite-audit
 
-Drop `SKILL-deai-lite.md` into your Claude Code, Cursor, Codex, or Antigravity skills directory.
+Drop `SKILL-deai-lite.md` into your Claude Code, Cursor, Codex, or Antigravity skills directory, or copy [`.cursor/rules/academic-anti-hallucination.mdc`](.cursor/rules/academic-anti-hallucination.mdc) into your project's `.cursor/rules/` folder for automatic Markdown/LaTeX/BibTeX guardrails.
 
 ## Full 4-Skill + 3-CLI Suite (Launch Offer ~50% Off)
 
